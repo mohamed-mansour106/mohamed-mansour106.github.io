@@ -5,4 +5,17 @@
     "package_name": "io.github.mohamedmansour106.mama",
     "sha256_cert_fingerprints": ["5C:3C:8D:F7:D2:71:01:40:6D:A8:E5:DD:E0:46:BF:68:2C:51:F7:8D:6C:0E:0B:25:95:64:A5:4B:8E:CB:FD:6B"]
   }
-}]
+},
+{
+  "relation": [
+    "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.mansour.lng.online",
+    "sha256_cert_fingerprints": [
+      "C0:E2:62:7C:2B:50:C5:9D:14:41:3F:35:CD:6E:2C:AC:9E:44:AB:A9:2F:1B:7D:83:BC:77:A3:45:FD:53:D9:48"
+    ]
+  }
+}
+]
